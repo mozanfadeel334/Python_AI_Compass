@@ -1,36 +1,30 @@
-import numpy as np
+## Pandas
 
-# 1. Create a 1D array containing 12 numbers
-numbers = np.array([12, 5, 18, 7, 20, 9, 15, 3, 25, 10, 8, 16])
+Pandas is a powerful Python library for data manipulation, analysis, and cleaning.
 
-# 2. Display the array's dimensions, shape, size, and data type
+This section provides a hands-on introduction to Pandas, covering its main data structures, essential operations, and practical applications.
 
+Topics Covered
 
-# 3. Extract the first 5 elements using slicing
+1. Introduction to Pandas
+2. Series
+3. DataFrames
+4. Reading and Writing Data
+5. Exploring and Inspecting Data
+6. Selecting and Filtering Data
+7. Adding, Modifying, and Deleting Data
+8. Handling Missing Data
+9. Sorting and Ranking
+10. Grouping and Aggregation
+11. Merging and Joining
+12. Data Cleaning and Transformation
 
+Learning Approach
 
-# 4. Calculate the mean, median, maximum, and minimum
+Each topic includes clear explanations, practical Python examples, and exercises to help learners build their data analysis skills.
 
+Requirements
 
-# 5. Calculate the square root of each element
-
-
-# 6. Add 10 to every element using broadcasting
-
-
-# 7. Reshape the array into a 3x4 matrix
-
-
-# 8. Transpose the matrix
-
-
-# 9. Extract all elements greater than 15
-
-
-# 10. Sort the original array in ascending order
-
-
-# 11. Find the index of the maximum element
-
-
-# 12. Split the original array into 3 equal parts
+- Python 3
+- Pandas
+- Jupyter Notebook
