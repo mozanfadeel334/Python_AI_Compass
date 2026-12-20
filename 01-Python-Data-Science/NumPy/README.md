@@ -1,4 +1,4 @@
-NumPy
+  NumPy
 
 Numerical Python (NumPy) is a fundamental Python library for numerical computing. It provides powerful tools for working with arrays, performing mathematical operations, and processing numerical data efficiently.
 
